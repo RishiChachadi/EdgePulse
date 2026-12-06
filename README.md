@@ -55,6 +55,19 @@ See the [protocol reference](docs/protocol.md) for the field layout and validati
 
 ESP32, Arduino C++, FreeRTOS, Wokwi, MQTT, Python and binary serialization.
 
+## Repository structure
+
+| Directory | Purpose |
+| --- | --- |
+| [firmware/](firmware/) | ESP32 sketch and supporting firmware |
+| [receiver/](receiver/) | Python MQTT subscriber and decoder |
+| [simulation/](simulation/) | Wokwi circuit configuration |
+| [tests/](tests/) | Automated protocol and receiver tests |
+| [docs/](docs/) | Technical documentation |
+| [assets/](assets/) | Demonstration screenshots and evidence |
+
+The directories are scaffolded with import instructions; original source and test files are pending.
+
 ## Reproducing the project
 
 The original firmware, circuit configuration, Python subscriber and test files must be imported before the project can be built or run from this repository. The documented architecture and protocol are provided as a reference, not a substitute for the original implementation.
